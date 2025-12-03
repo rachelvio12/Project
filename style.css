@@ -1,0 +1,177 @@
+/* === STYLE TEMA GUNADARMA UNGU === */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f0ff; 
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.header {
+    background: #5e2ea5; 
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.header a {
+    color: #ffdbfa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Card Tabel */
+.table-card {
+    width: 85%;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Judul halaman rata kiri */
+.page-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+/* Tombol Tambah Data rata kiri */
+.add-btn {
+    display: inline-block;
+    background: #5e2ea5;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.add-btn:hover {
+    background: #6220d6;
+}
+
+/* TABEL */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+table th {
+    background: #5e2ea5;
+    color: white;
+    padding: 12px;
+}
+
+table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:nth-child(even){
+    background: #f4ecff;
+}
+
+/* LINK EDIT & HAPUS */
+.btn-edit {
+    color: white !important;
+    background: #28a745;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn-edit:hover {
+    background: #218838;
+}
+
+.btn-hapus {
+    color: white !important;
+    background: #dc3545;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn-hapus:hover {
+    background: #c82333;
+}
+
+/* === FORM CARD === */
+.form-card {
+    width: 400px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #5e2ea5;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+}
+
+/* Tombol Update */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #5e2ea5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background: #4e2591;
+}
+
+/* Tombol Kembali */
+.back-btn {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background: #ddd;
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.back-btn:hover {
+    background: #ccc;
+}
